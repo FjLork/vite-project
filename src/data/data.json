@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "proyecto": "EXEC",
+    "tarea": 1001,
+    "dia": "2026-03-22"
+  },
+  {
+    "id": 2,
+    "proyecto": "SAP",
+    "tarea": 1002,
+    "dia": "2026-03-21"
+  },
+  {
+    "id": 3,
+    "proyecto": "EXEC",
+    "tarea": 1003,
+    "dia": "2026-03-20"
+  }
+]
